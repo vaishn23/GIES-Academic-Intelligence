@@ -1,0 +1,6 @@
+Cohort_Year,Retention_Rate,Students_Retained,Cohort_Size,Students_Not_Retained,Calculated_Retention_Rate,Retention_Change_PP,Validation_Difference
+2021,93.32,7720,8273,553,93.32,,0.0
+2022,94.32,7492,7943,451,94.32,1.0,0.0
+2023,94.8,7882,8314,432,94.8,0.48,0.0
+2024,95.33,8582,9002,420,95.33,0.53,0.0
+2025,94.88,8724,9195,471,94.88,-0.45,0.0
